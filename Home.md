@@ -16,6 +16,18 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 5. Isolated analogue and digital inputs 
 6. Outputs?
 
+## Current prototype modules used
+
+1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html or https://shop.hatlabs.fi/products/halmet Halmet is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
+2. Solar charge controller. https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
+3. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
+4. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
+5. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
+6. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
+7. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
+8. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
+
+
 
 
 
