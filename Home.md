@@ -19,20 +19,28 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 
 ## Current prototype modules used
 
-1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html / https://www.ebay.com.au/itm/165278530925 or https://shop.hatlabs.fi/products/halmet Halmet is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
+### Tinny Version
+
+1. ESP32 with LoRa https://www.ebay.com.au/itm/165278530925
+2. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
+3. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
+4. Carl's float switch: ? (Note that this will need to be very close to the ESP32 if it is used as a simple unpowered switch)
+5. Waterproof case: 
+
+### Cruiser version
+
+1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html or Halmet is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
 2. Solar charge controller. https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
 3. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
-4. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
-5. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
-6. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
-7. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
-8. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
-9. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
-10. Project box. https://www.ebay.com.au/itm/304767089292
-11. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
-12. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
-13. Tinned two core cable. 
-14. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
+4. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
+5. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
+6. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
+7. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
+8. Project box. https://www.ebay.com.au/itm/304767089292
+9. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
+10. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
+11. Tinned two core cable. 
+12. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
 
 
 
