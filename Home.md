@@ -19,7 +19,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 
 ## Current prototype modules used
 
-### Tinny Version
+### Tinny version
 
 1. ESP32 with LoRa https://www.ebay.com.au/itm/165278530925
 2. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
