@@ -26,6 +26,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 6. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
 7. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
 8. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
+9. Project box. https://www.ebay.com.au/itm/304767089292
 
 
 
