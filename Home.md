@@ -29,6 +29,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 9. Project box. https://www.ebay.com.au/itm/304767089292
 10. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
 11. Tinned two core cable. 
+12. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
 
 
 
