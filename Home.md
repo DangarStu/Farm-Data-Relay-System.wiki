@@ -25,7 +25,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 2. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
 3. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
 4. Carl's float switch: ? (Note that this will need to be very close to the ESP32 if it is used as a simple unpowered switch)
-5. Waterproof case: 
+5. Waterproof case: Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
 
 ### Cruiser version
 
@@ -36,7 +36,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 5. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
 6. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
 7. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
-8. Project box. https://www.ebay.com.au/itm/304767089292
+8. Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
 9. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
 10. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
 11. Tinned two core cable. 
