@@ -23,9 +23,10 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 
 1. ESP32 with LoRa https://www.ebay.com.au/itm/165278530925
 2. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
-3. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
-4. Carl's float switch: ? (Note that this will need to be very close to the ESP32 if it is used as a simple unpowered switch)
-5. Waterproof case: Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
+3. Antenna tail. https://www.aliexpress.com/item/1005004025227254.html
+4. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
+5. Carl's float switch: ? (Note that this will need to be very close to the ESP32 if it is used as a simple unpowered switch)
+6. Waterproof case: Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
 
 ### Cruiser version
 
@@ -34,13 +35,14 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 3. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 4. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
 5. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
-6. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
-7. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
-8. Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
-9. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
-10. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
-11. Tinned two core cable. 
-12. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
+6. Antenna tail.
+7. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
+8. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
+9. Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
+10. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
+11. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
+12. Tinned two core cable. 
+13. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
 
 
 
