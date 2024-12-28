@@ -37,7 +37,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 3. 7v - 30v -> 5v buck converter: https://core-electronics.com.au/dc-dc-buck-converter-7-24v-to-5v-4a.html
 3. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 4. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
-5. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
+5. Large LoRa antenna. https://core-electronics.com.au/high-gain-omni-outdoor-antenna-with-rp-sma-connector-915mhz-6dbi-lora-au915-as923.html
 6. Antenna tail.
 7. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
 8. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
@@ -47,6 +47,10 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 12. Tinned two core cable. <TJD to add link>
 13. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
 
+### Repeater
+
+1. Battery. https://www.ebay.com.au/itm/204072144657
+2. Solar cell. https://www.amazon.com.au/SUNER-POWER-Waterproof-Battery-Maintainer/dp/B07XNZZHK5
 
 
 
