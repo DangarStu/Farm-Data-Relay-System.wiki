@@ -23,7 +23,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 
 ### Tinny version (no external power, no battery monitoring, will last approximately a year)
 
-1. ESP32 with LoRa https://www.ebay.com.au/itm/165278530925
+1. ESP32 with LoRa https://www.ebay.com.au/itm/165278530925 (https://meshtastic.org/docs/hardware/devices/lilygo/tbeam/?t-beam=1.1)
 2. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
 3. Antenna tail. https://www.aliexpress.com/item/1005004025227254.html
 4. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
