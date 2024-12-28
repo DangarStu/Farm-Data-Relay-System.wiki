@@ -32,6 +32,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 
 1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html or Halmet is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
 2. Solar charge controller. https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
+3. 7v - 30v -> 5v buck converter: https://core-electronics.com.au/dc-dc-buck-converter-7-24v-to-5v-4a.html
 3. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 4. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
 5. Large LoRa antenna. https://core-electronics.com.au/lora-fiberglass-antenna-kit-902-928mhz-3dbi-with-antenna-base.html
