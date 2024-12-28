@@ -44,7 +44,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 9. Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
 10. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
 11. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
-12. Tinned two core cable. 
+12. Tinned two core cable. <TJD to add link>
 13. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
 
 
