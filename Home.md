@@ -4,9 +4,9 @@ Initial use case is monitoring a boat, starting with a clear need all islanders 
 
 ## Index
 
-[Overview](Overview)
-[Hardware requirements](Hardware)
-[Software requirements](Software)
+1. [Overview](Overview)
+2. [Hardware requirements](Hardware)
+3. [Software requirements](Software)
 
 
 
