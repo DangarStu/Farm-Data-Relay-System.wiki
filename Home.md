@@ -4,7 +4,7 @@ Initial use case is monitoring a boat. Could definitely be broader than that but
 
 ## Index
 
-[Hardware] Hardware requirements
+[Hardware requirements](Hardware)
 
 
 
