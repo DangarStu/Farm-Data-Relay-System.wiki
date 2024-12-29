@@ -5,6 +5,7 @@
 ### Constraints
 
 1. Currently all devices are addressed by a single integer and data types by a second integer. 
+2. 255 byte packet limit for LoRa.
 
 ### Requirements
 
