@@ -21,28 +21,30 @@
 ### Tinny version (no external power, no battery monitoring, will last approximately a year)
 
 1. ESP32 with LoRa https://www.ebay.com.au/itm/165278530925 (https://meshtastic.org/docs/hardware/devices/lilygo/tbeam/?t-beam=1.1)
-2. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
-3. Antenna tail. https://www.aliexpress.com/item/1005004025227254.html
-4. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
-5. Carl's float switch: ? (Note that this will need to be very close to the ESP32 if it is used as a simple unpowered switch)
-6. Waterproof case: Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
+2. Protoboard. https://core-electronics.com.au/makerverse-protoboard-30-row.html
+3. Small LoRa antenna. https://core-electronics.com.au/915mhz-lora-antenna-rp-sma-1-2-wave-2dbi.html
+4. Antenna tail. https://www.aliexpress.com/item/1005004025227254.html
+5. 18650 Battery for holder. https://www.ebay.com.au/itm/396045866247
+6. Carl's float switch: ? (Note that this will need to be very close to the ESP32 if it is used as a simple unpowered switch)
+7. Waterproof case: Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
 
 ### Cruiser version
 
 1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html or Halmet is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
-2. Solar charge controller. https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
-3. 7v - 30v -> 5v buck converter: https://core-electronics.com.au/dc-dc-buck-converter-7-24v-to-5v-4a.html
-3. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
-4. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
-5. Large LoRa antenna. https://core-electronics.com.au/high-gain-omni-outdoor-antenna-with-rp-sma-connector-915mhz-6dbi-lora-au915-as923.html
-6. Antenna tail.
-7. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
-8. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
-9. Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
-10. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
-11. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
-12. Tinned two core cable. <TJD to add link>
-13. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
+2. Protoboard. https://core-electronics.com.au/makerverse-protoboard-30-row.html
+3. Solar charge controller. https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
+4. 7v - 30v -> 5v buck converter: https://core-electronics.com.au/dc-dc-buck-converter-7-24v-to-5v-4a.html
+5. Voltage and current measuring. https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
+6. 6Ah lithium battery. https://core-electronics.com.au/polymer-lithium-ion-battery-6000mah.html
+7. Large LoRa antenna. https://core-electronics.com.au/high-gain-omni-outdoor-antenna-with-rp-sma-connector-915mhz-6dbi-lora-au915-as923.html
+8. Antenna tail.
+9. Solar cell. https://www.altronics.com.au/p/n0004f-powerhouse-4w-6v-polycrystalline-solar-panel/
+10. Opto isolator for digital input such as a float switch on a long cable. https://core-electronics.com.au/opto-isolator-breakout.html
+11. Project box. https://www.ebay.com.au/itm/304767089292 (190x280 to be same size as solar cell)
+12. USB socket. https://core-electronics.com.au/micro-b-round-panel-mount-extension-cable-30cm.html
+13. Float switch. https://www.ebay.com.au/itm/375306321861 https://www.aliexpress.com/item/33004754249.html
+14. Tinned two core cable. <TJD to add link>
+15. Cable glands. https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099521495799&sku_id=17592237476333
 
 ### Repeater
 
