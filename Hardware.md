@@ -30,7 +30,7 @@
 
 ### Cruiser version
 
-1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html or Halmet is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
+1. ESP32 with LoRa https://www.aliexpress.com/item/1005007659670298.html or [Halmet](https://shop.hatlabs.fi/products/halmet) is more marine focussed with multiple analog and digital inputs, accepts via range of DC input to power it and has NMEA but doesn't have LoRa.
 2. Protoboard. https://core-electronics.com.au/makerverse-protoboard-30-row.html
 3. Solar charge controller. https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
 4. 7v - 30v -> 5v buck converter: https://core-electronics.com.au/dc-dc-buck-converter-7-24v-to-5v-4a.html
